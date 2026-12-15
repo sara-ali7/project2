@@ -25,7 +25,6 @@ class SkeletonBox extends StatelessWidget {
   }
 }
 
-// Placeholder card shown while projects are loading.
 class ProjectCardSkeleton extends StatelessWidget {
   const ProjectCardSkeleton({super.key});
 
