@@ -26,7 +26,6 @@ class ProfileHeader extends StatelessWidget {
         padding: const EdgeInsets.all(24),
         child: Column(
           children: [
-            // Soft sand card with a large curved top-right corner like the reference UI.
             Container(
               width: double.infinity,
               padding: const EdgeInsets.symmetric(vertical: 28),
